@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "demo": false,
-  "generated_at": "2026-12-06T07:12:54.138Z",
+  "generated_at": "2026-12-07T04:09:30.458Z",
   "target": {
     "shop_name": "メガビッグ 布施駅前店",
     "room_name": "フラットルーム",
@@ -17,18 +17,6 @@
     "error": "api_http_403_/AjaxOwned/reservableList"
   },
   "days": [
-    {
-      "date": "2026-12-06",
-      "scan_status": "pending",
-      "coverage_complete": false,
-      "negative_result_confirmed": false,
-      "checked_slot_count": 0,
-      "total_slot_count": 0,
-      "checked_at": null,
-      "slots": [],
-      "slot_checks": [],
-      "candidate_start_times": []
-    },
     {
       "date": "2026-12-07",
       "scan_status": "pending",
@@ -91,6 +79,18 @@
     },
     {
       "date": "2026-12-12",
+      "scan_status": "pending",
+      "coverage_complete": false,
+      "negative_result_confirmed": false,
+      "checked_slot_count": 0,
+      "total_slot_count": 0,
+      "checked_at": null,
+      "slots": [],
+      "slot_checks": [],
+      "candidate_start_times": []
+    },
+    {
+      "date": "2026-12-13",
       "scan_status": "pending",
       "coverage_complete": false,
       "negative_result_confirmed": false,
