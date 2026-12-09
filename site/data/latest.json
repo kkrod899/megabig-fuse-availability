@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "demo": false,
-  "generated_at": "2026-12-09T07:37:36.490Z",
+  "generated_at": "2026-12-09T11:01:49.403Z",
   "target": {
     "shop_name": "メガビッグ 布施駅前店",
     "room_name": "フラットルーム",
@@ -13,10 +13,8 @@
   },
   "scan": {
     "status": "blocked",
-    "scanned_days": [
-      "2026-12-09"
-    ],
-    "error": "blocked_http_403"
+    "scanned_days": [],
+    "error": "api_http_403_/AjaxOwned/reservableList"
   },
   "days": [
     {
