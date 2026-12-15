@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "demo": false,
-  "generated_at": "2026-12-14T13:50:14.093Z",
+  "generated_at": "2026-12-15T16:39:29.356Z",
   "target": {
     "shop_name": "メガビッグ 布施駅前店",
     "room_name": "フラットルーム",
@@ -14,33 +14,9 @@
   "scan": {
     "status": "blocked",
     "scanned_days": [],
-    "error": "api_http_403_/AjaxOwned/reservableList"
+    "error": "blocked_http_403"
   },
   "days": [
-    {
-      "date": "2026-12-14",
-      "scan_status": "pending",
-      "coverage_complete": false,
-      "negative_result_confirmed": false,
-      "checked_slot_count": 0,
-      "total_slot_count": 0,
-      "checked_at": null,
-      "slots": [],
-      "slot_checks": [],
-      "candidate_start_times": []
-    },
-    {
-      "date": "2026-12-15",
-      "scan_status": "pending",
-      "coverage_complete": false,
-      "negative_result_confirmed": false,
-      "checked_slot_count": 0,
-      "total_slot_count": 0,
-      "checked_at": null,
-      "slots": [],
-      "slot_checks": [],
-      "candidate_start_times": []
-    },
     {
       "date": "2026-12-16",
       "scan_status": "pending",
@@ -91,6 +67,30 @@
     },
     {
       "date": "2026-12-20",
+      "scan_status": "pending",
+      "coverage_complete": false,
+      "negative_result_confirmed": false,
+      "checked_slot_count": 0,
+      "total_slot_count": 0,
+      "checked_at": null,
+      "slots": [],
+      "slot_checks": [],
+      "candidate_start_times": []
+    },
+    {
+      "date": "2026-12-21",
+      "scan_status": "pending",
+      "coverage_complete": false,
+      "negative_result_confirmed": false,
+      "checked_slot_count": 0,
+      "total_slot_count": 0,
+      "checked_at": null,
+      "slots": [],
+      "slot_checks": [],
+      "candidate_start_times": []
+    },
+    {
+      "date": "2026-12-22",
       "scan_status": "pending",
       "coverage_complete": false,
       "negative_result_confirmed": false,
